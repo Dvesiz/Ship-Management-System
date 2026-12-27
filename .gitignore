@@ -109,3 +109,8 @@ nul
 .dev.vars*
 !.dev.vars.example
 !.env.example
+
+# Local workspaces and backup copies
+.agent/
+.omc/
+code/

@@ -4,6 +4,11 @@ import path from 'path'   // ✅ 新增
 
 export default defineConfig({
   plugins: [vue()],
+  test: {
+    environment: 'jsdom',
+    globals: true,
+    setupFiles: './src/tests/setup.js'
+  },
 
   // ✅ 关键：配置 @ 别名
   resolve: {
@@ -15,7 +20,6 @@ export default defineConfig({
   server: {
     host: true,
     allowedHosts: [
-      'dhy721.dpdns.org',
       'localhost',
       '127.0.0.1'
     ],
